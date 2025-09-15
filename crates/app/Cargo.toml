@@ -1,0 +1,19 @@
+[package]
+name = "app"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "app"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+interoptopus = { workspace = true }
+the_interop_impl = { path = "../the_interop_impl" }
+
+[build-dependencies]
+the_build_inventory = { path = "../the_build_inventory" }
+the_interop_impl = { path = "../the_interop_impl" }
+interoptopus = { workspace = true }
+interoptopus_backend_csharp = { workspace = true }

@@ -1,0 +1,8 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.dependencies]
+interoptopus = { version = "=0.15.0-alpha.15" }
+interoptopus_backend_csharp = { version = "=0.15.0-alpha.15" }
+the_common_lib = { path = "crates/the_common_lib" }
