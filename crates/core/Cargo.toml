@@ -1,0 +1,9 @@
+[package]
+name = "core"
+description = "Base of .NET-to-Rust interop."
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+interoptopus = { workspace = true }

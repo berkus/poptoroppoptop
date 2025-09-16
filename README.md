@@ -1,7 +1,6 @@
-the_common_lib - aka oxiffi, provides common types and fns/services
+core - aka oxiffi, provides common types and fns/services
 
-the_interop_impl - aka bridge, exports the_common_lib api, adding project-specific functionality
+ffi - aka bridge, exports core api, adding project-specific functionality;
+      provides inventory for build.rs in ffi_build.
 
-the_build_inventory - aka interop, used by build.rs to codegen, needs types from the_common_lib and the_interop_impl to export them.
-
-app - the actual app library
+ffi_build - the actual app library
