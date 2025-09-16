@@ -1,5 +1,5 @@
 [package]
-name = "app"
+name = "ffi_build"
 version = "0.0.0"
 edition = "2024"
 publish = false
@@ -9,11 +9,9 @@ name = "app"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-interoptopus = { workspace = true }
-the_interop_impl = { path = "../the_interop_impl" }
+ffi = { path = "../ffi" }
 
 [build-dependencies]
-the_build_inventory = { path = "../the_build_inventory" }
-the_interop_impl = { path = "../the_interop_impl" }
+ffi = { path = "../ffi" }
 interoptopus = { workspace = true }
 interoptopus_backend_csharp = { workspace = true }

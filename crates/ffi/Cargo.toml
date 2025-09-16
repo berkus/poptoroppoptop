@@ -1,0 +1,10 @@
+[package]
+name = "ffi"
+description = "Implementation of FFI API callable by C#, uses base types from core, provides inventory."
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+interoptopus = { workspace = true }
+core = { path = "../core" }
